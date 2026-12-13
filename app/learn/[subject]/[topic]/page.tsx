@@ -40,6 +40,7 @@ function formatLite(md: string): string {
     .replace(/&/g, "&amp;").replace(/</g, "&lt;")
     .replace(/^### (.*)$/gm, "<h4>$1</h4>")
     .replace(/^## (.*)$/gm, "<h3>$1</h3>")
+    .replace(/^# (?!#)(.*)$/gm, "<h3>$1</h3>")
     .replace(/\$\$([\s\S]+?)\$\$/g, "<code>$1</code>")
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/\n/g, "<br/>");
