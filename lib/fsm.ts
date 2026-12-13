@@ -1,10 +1,12 @@
 /**
- * fsm.ts — pure lesson-loop state machine for Professor Whiskers.
+ * fsm.ts — pure lesson-loop state machine for Proffy.
  *
  * Contract (FSM teaching loop):
  *   HOOK -> EXPLAIN -> CHECK -> EVALUATE -> ADAPT -> CHECK ... -> WRAP_UP
  * - Deterministic grading happens BEFORE any praise/roast.
- * - Roast never touches intelligence/identity; pedagogy/humor ~70/30.
+ * - Roasts target YOU (the learner) AND your mistakes — playful heat, Nigerian flavour.
+ *   Hard lines that never move: tribe, ethnicity, faith, gender, family, background,
+ *   socioeconomic status — plus genuine distress. Pedagogy/humor ~70/30.
  * - Distress breaker: any distress signal forces roast off + empathetic mood.
  * - Be Nice toggle and exam_mode force roast off.
  */
@@ -57,38 +59,38 @@ const ROAST_BANK: Record<number, { wrong: string[]; right: string[] }> = {
   0: { wrong: [], right: [] },
   1: {
     wrong: [
-      "Ouch — that option was doing push-ups in the wrong compound. Let's trace the step again.",
-      "Close! That answer took the wrong bus at the junction. Come back, we dey together.",
+      "Ah ah, YOU did that one with full chest? Cute. Let's trace the step before chest beats logic again.",
+      "You really looked at four options and chose violence. Come, Proffy will hold your hand through it.",
     ],
-    right: ["Clean! Sharp like fresh chalk."],
+    right: ["Clean! See? YOU can actually do this. Proffy is watching — proudly."],
   },
   2: {
     wrong: [
-      "Eh?! That answer fumbled like a goalkeeper with soap on his gloves. Pick the ball and let's redo the step.",
-      "My whiskers twitched — that option is doing shakara where e no belong. Back to the working!",
+      "You fumbled that like a goalkeeper with soap on his gloves — and YOU knew the step. Pick the ball up.",
+      "My whiskers twitched: you guessed instead of thinking, and Proffy sees you. Back to the working!",
     ],
-    right: ["Correct! Even the chalk is applauding."],
+    right: ["Correct! YOU did that. Even the chalk is applauding you."],
   },
   3: {
     wrong: [
-      "Haba! That answer entered the wrong classroom and sat down with confidence. Stand up, let's walk the steps again.",
-      "Your brain said 'trust me' and then took you to the wrong motor park. No wahala — recheck the step.",
+      "Haba YOU! That answer entered the wrong classroom and sat down with confidence — exactly like you just did. Stand up, let's walk the steps again.",
+      "Your brain said 'trust me bro' and drove YOU to the wrong motor park. You followed. No wahala — recheck the step.",
     ],
-    right: ["Na so! Correct with chest. WAEC is shaking."],
+    right: ["Na so! Correct with chest. WAEC is shaking because of YOU."],
   },
   4: {
     wrong: [
-      "Kai! That option is collecting salary for a job it did not do. Sack it and hire the correct step.",
-      "That answer behaved like NEPA — disappeared when needed most. Let's restore power to the working.",
+      "You are collecting full-marks salary for zero working shown. Sack the laziness, hire the method.",
+      "You behaved like NEPA during that question — present at the start, gone when needed most. Restore YOUR power: redo the step.",
     ],
-    right: ["Correct! JAMB marking scheme just smiled."],
+    right: ["Correct! The JAMB marking scheme just smiled at YOU."],
   },
   5: {
     wrong: [
-      "HA! That answer came with full confidence and zero direction — like a danfo driver who missed the last bus stop but kept shouting 'enter with change!' Reverse and recheck!",
-      "That option failed so spectacularly the whiteboard asked for hazard allowance. Luckily, failure is just data — step back and attack!",
+      "CONFIDENCE: 100. DIRECTION: missing. You missed like a danfo driver shouting 'enter with change' straight past the bus stop. Reverse, champ!",
+      "You failed so loudly the whiteboard filed a noise complaint. Lucky for you, Proffy charges per comeback — step back and attack!",
     ],
-    right: ["PERFECT! The ancestors of mathematics just nodded."],
+    right: ["PERFECT! The ancestors of mathematics just nodded at YOU."],
   },
 };
 
@@ -99,8 +101,9 @@ function clampLevel(level: number): number {
 
 /**
  * Calibrated roast. Returns null when no roast should be applied:
- * distressed, level 0, or a correct answer on low levels only roasts lightly.
- * Roasts target the ANSWER's behaviour, never the learner's intelligence/identity.
+ * distressed, level 0, or Be Nice mode. Roasts target the LEARNER and the
+ * mistake (your confidence, your guessing, your skipped steps) — never tribe,
+ * faith, family, background, or genuine struggle.
  */
 export function roastFor(
   level: number,

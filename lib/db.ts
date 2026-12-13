@@ -40,7 +40,7 @@ export interface Db {
   run(text: string, params?: unknown[]): Promise<DbRunResult>;
 }
 
-const SQLITE_PATH = path.join(process.cwd(), "data", "whiskers.sqlite");
+const SQLITE_PATH = path.join(process.cwd(), "data", "proffy.sqlite");
 
 const SEED_COURSES: Array<{ slug: string; title: string }> = [
   { slug: "math", title: "Mathematics" },
