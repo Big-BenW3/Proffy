@@ -180,10 +180,10 @@ export default function Onboarding() {
             <div className="bubble-in">
               <h1 className="text-center font-display text-3xl font-extrabold">How spicy may I roast?</h1>
               <p className="mt-1 text-center text-sm font-bold text-ink/70">
-                1 = gentle · 5 = full pepper. {teen ? "Under-18 accounts cap at 3 — house rules." : "Roasts target mistakes, never you."}
+                1 = gentle · 5 = full pepper. {teen ? "Under-18 accounts cap at 3 — house rules." : "Proffy roasts YOU and your mistakes — never tribe, faith, family or background."}
               </p>
               <div className="mt-5 flex items-center gap-4">
-                <span aria-hidden="true" className="text-2xl">🌶️</span>
+                <span aria-hidden="true" className="inline-flex h-7 w-7 items-center justify-center rounded-full border-2 border-ink bg-lemon-300 font-display text-sm font-extrabold">!</span>
                 <label htmlFor="ob-roast" className="sr-only">Roast level 1 to {roastCap}</label>
                 <input
                   id="ob-roast" type="range" min={1} max={5} step={1} value={roastShown}
@@ -221,7 +221,7 @@ export default function Onboarding() {
             ) : (
               <button type="button" onClick={finish} disabled={spinning}
                 className="btn-pill min-h-[48px] bg-lemon-300 text-sm text-ink disabled:opacity-60">
-                {spinning ? "Dressing the professor…" : `Dive into ${subject.name}`}
+                {spinning ? "Dressing Proffy…" : `Dive into ${subject.name}`}
                 <span className="btn-dot bg-white" aria-hidden="true">✦</span>
               </button>
             )}

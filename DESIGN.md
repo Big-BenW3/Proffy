@@ -4,7 +4,7 @@
 
 ## World
 
-Sky Lemon classroom: airy sky-tinted ground, lemon highlighter accents, ink outlines. Baloo 2 display + Nunito body. Chibi chunky Whiskers everywhere-buddy. Double-bezel cards, pill CTAs with nested icon dots. Particles sparkle field on hero only.
+Sky Lemon classroom: airy sky-tinted ground, lemon highlighter accents, ink outlines. Baloo 2 display + Nunito body. Chibi chunky Proffy everywhere-buddy. Double-bezel cards, pill CTAs with nested icon dots. 3D depth field (orbs + warp starfield) on hero only.
 
 ## Tokens
 

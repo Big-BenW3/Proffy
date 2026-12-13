@@ -33,7 +33,7 @@ const SUBJECT_COSTUME: Record<string, MascotCostume> = {
 };
 
 /**
- * Professor Whiskers — chibi chunky SVG cat.
+ * Proffy — chibi chunky SVG cat.
  * Uniform idle motion (transform/opacity keyframes only):
  * breathing ±4px 3s, blink every 4s, ear twitch every 7s, tail wag 2.4s.
  * Pupils track the cursor (±6px). Mouth lip-syncs while `speaking`.
@@ -45,7 +45,7 @@ export default function Mascot({
   subject,
   size = 180,
   spinning = false,
-  label = "Professor Whiskers, chibi cat tutor",
+  label = "Proffy, chibi cat tutor",
   className,
 }: Props) {
   const resolved: MascotCostume =

@@ -16,7 +16,7 @@ Primary: Senior Secondary students SSS1-SSS3 + private candidates preparing for 
 
 ## Product Purpose
 
-Charismatic outfit-swapping AI tutor (Professor Whiskers) on interactive whiteboard delivering bite-size exam-mastery lessons, exam-style drills, calibrated roasts without sacrificing accuracy. Success = improved mastery map (locked/learning/shaky/solid) + SM-2 retention.
+Charismatic outfit-swapping AI tutor (Proffy) on interactive whiteboard delivering bite-size exam-mastery lessons, exam-style drills, and calibrated roasts of YOU and your mistakes — without sacrificing accuracy. Success = improved mastery map (locked/learning/shaky/solid) + SM-2 retention.
 
 ## Positioning
 
@@ -32,7 +32,7 @@ Flows: Landing hero + 6-turn guest sandbox (Redis/ephemeral → migrated on sign
 
 ## Brand Commitments
 
-Name: Professor Whiskers. Light playful Sky Lemon theme, Baloo 2 + Nunito, particles hero bg, 3D-clay + sticker corners, chibi chunky cat everywhere-buddy, unified cream board. (Confirmed from user answers.)
+Name: Proffy. Light playful Sky Lemon theme, Baloo 2 + Nunito, 3D depth hero bg, 3D-clay + sticker corners, chibi chunky cat everywhere-buddy, unified cream board. (Confirmed from user answers.)
 
 ## Evidence on Hand
 
@@ -40,7 +40,7 @@ content/syllabus/*.json (7), content/notes/* (120 shallow), lessons/* (120 ultra
 
 ## Product Principles
 
-1. Accuracy over banter — roast never touches intelligence/identity.
+1. Accuracy over banter — Proffy roasts you and your mistakes, never background, tribe, faith, family, or genuine distress.
 2. Bite-size boards beat walls of text (≤60 words/turn).
 3. Deterministic grading before LLM praise.
 4. Low-data + fast turns for Nigerian mobile.

@@ -336,7 +336,7 @@ export default function LearnPage({ params }: Props) {
               <div ref={logRef} className="mt-5 max-h-64 space-y-2 overflow-y-auto pr-1" aria-label="Conversation" aria-live="polite">
                 {turns.map((t, i) => (
                   <div key={i} className={`max-w-[90%] rounded-2xl border-2 px-3 py-2 text-sm font-semibold ${t.role === "you" ? "ml-auto border-ink bg-sky-100" : "border-ink/20 bg-white"}`}>
-                    <span className="font-extrabold">{t.role === "you" ? "You: " : "Whiskers: "}</span>{t.text}
+                    <span className="font-extrabold">{t.role === "you" ? "You: " : "Proffy: "}</span>{t.text}
                   </div>
                 ))}
               </div>

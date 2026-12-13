@@ -12,7 +12,7 @@ const SUBJECTS = [
   "Civic",
 ];
 
-test.describe("Professor Whiskers full workflow", () => {
+test.describe("Proffy full workflow", () => {
   test("landing hero visible + sandbox interactive", async ({ page }) => {
     await page.goto("/");
     // hero headline + CTA
@@ -147,7 +147,7 @@ test.describe("Professor Whiskers full workflow", () => {
     const convo = page.locator('[aria-label="Conversation"]');
     await expect(convo.getByText(/You: /).first()).toBeVisible({ timeout: 15_000 });
     // tutor replies (either /api/lesson/turn speech or "Locked in!" fallback)
-    await expect(convo.getByText(/Whiskers: /).first()).toBeVisible({ timeout: 15_000 });
+    await expect(convo.getByText(/Proffy: /).first()).toBeVisible({ timeout: 15_000 });
   });
 
   test("dashboard renders 7 subjects", async ({ page }) => {

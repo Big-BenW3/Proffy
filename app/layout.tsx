@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ux/Toast";
 import "./globals.css";
 
 /*
- * DIRECTION CONTRACT — Professor Whiskers (Sky Lemon light playful)
+ * DIRECTION CONTRACT — Proffy (Sky Lemon light playful)
  * THESIS: Entertainment drives retention; curriculum-grounded pedagogy drives mastery.
  * OWN-WORLD: A sunlit classroom where a chibi professor cat teaches WAEC/JAMB bite-size lessons on a cream board.
  * STORY: Land on the hero -> try 6 free sandbox turns -> onboard in <45s -> learn in the FSM loop -> track mastery on the dashboard.
@@ -15,9 +15,9 @@ import "./globals.css";
  */
 
 export const metadata: Metadata = {
-  title: "Professor Whiskers — WAEC & JAMB Tutor",
+  title: "Proffy — WAEC & JAMB Tutor",
   description:
-    "Bite-size WAEC/SSCE and JAMB UTME lessons with Professor Whiskers, the chibi cat tutor. 7 subjects, roasts included.",
+    "Bite-size WAEC/SSCE and JAMB UTME lessons with Proffy, the chibi cat tutor who roasts you and your mistakes. 7 subjects.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -52,9 +52,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Toaster />
         <footer className="border-t-2 border-ink bg-white">
           <div className="mx-auto flex max-w-5xl flex-col items-center gap-3 px-4 py-8 text-center sm:flex-row sm:justify-between sm:text-left">
-            <p className="font-display text-lg font-bold">Professor Whiskers</p>
+            <p className="font-display text-lg font-bold">Proffy</p>
             <p className="max-w-md text-sm font-semibold text-ink/80">
-              Bite-size WAEC &amp; JAMB lessons for SSS1–SSS3. Accuracy over banter — roasts never touch intelligence or identity.
+              Bite-size WAEC &amp; JAMB lessons for SSS1–SSS3. Proffy roasts YOU and your mistakes — never your tribe, faith, family or background.
             </p>
             <nav aria-label="Footer" className="flex flex-wrap justify-center gap-2">
               <Link href="/#sandbox" className="inline-flex min-h-[48px] items-center rounded-full border-2 border-ink bg-sky-100 px-4 py-1.5 text-sm font-bold">Sandbox</Link>

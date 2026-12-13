@@ -112,7 +112,7 @@ function Sandbox() {
         setStatus("success");
         if (n >= 6) {
           setBurst((b) => b + 1);
-          toast.success("6 turns complete — sharp!", "Create your free pass to keep learning with Whiskers.");
+          toast.success("6 turns complete — sharp!", "Create your free pass to keep learning with Proffy.");
         }
         window.setTimeout(() => {
           setStatus("idle");
@@ -134,7 +134,7 @@ function Sandbox() {
           <div className="flex flex-col items-center" aria-hidden="false">
             <Mascot mood={done ? "smug" : "happy"} speaking={speaking} size={150} />
             <div className="-mt-3 w-44 rounded-2xl border-2 border-ink bg-amber-200 px-3 py-2 text-center">
-              <span className="font-display text-sm font-bold">Whiskers&apos; desk</span>
+              <span className="font-display text-sm font-bold">Proffy&apos;s desk</span>
             </div>
           </div>
           <div className="w-full flex-1">
@@ -164,7 +164,7 @@ function Sandbox() {
               </Link>
             ) : (
               <form onSubmit={send} className="mt-3 flex flex-wrap gap-2">
-                <label htmlFor="sandbox-input" className="sr-only">Ask Professor Whiskers anything</label>
+                <label htmlFor="sandbox-input" className="sr-only">Ask Proffy anything</label>
                 <ClearableInput
                   id="sandbox-input"
                   value={draft}
@@ -184,7 +184,7 @@ function Sandbox() {
                 {turns.map((t, i) => (
                   <li key={i} className="rounded-2xl border-2 border-ink/15 bg-white/70 p-3 text-sm">
                     <p className="font-bold">You: {t.q}</p>
-                    <p className="mt-1 text-ink/85"><span className="font-bold">Whiskers:</span> {t.a}</p>
+                    <p className="mt-1 text-ink/85"><span className="font-bold">Proffy:</span> {t.a}</p>
                   </li>
                 ))}
               </ol>
@@ -217,8 +217,8 @@ export default function Home() {
           </p>
           <h1 className="rise rise-2 font-display mt-4 break-words text-[2rem] font-extrabold leading-[1.2] min-[400px]:text-4xl sm:text-6xl sm:leading-[1.15]">
             Pass WAEC &amp; JAMB with a cat who roasts{" "}
-            <span className="inline-block max-w-full rounded-2xl border-2 border-ink bg-lemon-300 px-3">your mistakes,</span>{" "}
-            <span className="inline-block max-w-full rounded-2xl border-2 border-ink bg-lemon-300 px-3">not you.</span>
+            <span className="inline-block max-w-full rounded-2xl border-2 border-ink bg-lemon-300 px-3">you,</span>{" "}
+            <span className="inline-block max-w-full rounded-2xl border-2 border-ink bg-lemon-300 px-3">and your mistakes.</span>
           </h1>
           <p className="rise rise-3 mx-auto mt-4 max-w-xl text-base font-semibold text-ink/85 sm:text-lg">
             Bite-size lessons, exam-style drills, and calibrated roasts — built for the Nigerian syllabus.

@@ -64,12 +64,12 @@ export default function Nav() {
         <Link
           href="/"
           className="flex min-w-0 items-center gap-2 rounded-full py-1 pl-1 pr-2 sm:pr-3"
-          aria-label="Professor Whiskers home"
+          aria-label="Proffy home"
           onClick={() => setOpen(false)}
         >
           <ChibiMark />
           <span className="truncate whitespace-nowrap font-display text-base font-extrabold leading-none min-[400px]:text-lg">
-            Professor Whiskers
+            Proffy
           </span>
         </Link>
         <span className="mx-1 hidden h-6 w-0.5 flex-none rounded bg-sky-200 sm:block" aria-hidden="true" />
