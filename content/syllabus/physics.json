@@ -1,0 +1,121 @@
+[
+  {
+    "topic_id": "phy-01-measurements-units",
+    "title": "Measurements, Units and Dimensions",
+    "file": "content/notes/physics/phy-01-measurements-units.md",
+    "formulas": ["density = m/V", "[X] = M^a L^b T^c", "percentage error = (Δx/x)×100%"],
+    "objectives": ["SI base units and prefixes", "dimensions and homogeneity", "Vernier/micrometer readings"]
+  },
+  {
+    "topic_id": "phy-02-scalars-vectors",
+    "title": "Scalars and Vectors",
+    "file": "content/notes/physics/phy-02-scalars-vectors.md",
+    "formulas": ["R = sqrt(A^2+B^2+2ABcosθ)", "A_x = Acosθ, A_y = Asinθ"],
+    "objectives": ["scalar vs vector", "parallelogram addition", "equilibrium and relative velocity"]
+  },
+  {
+    "topic_id": "phy-03-linear-motion",
+    "title": "Linear Motion and Equations of Motion",
+    "file": "content/notes/physics/phy-03-linear-motion.md",
+    "formulas": ["v=u+at", "s=ut+1/2at^2", "v^2=u^2+2as"],
+    "objectives": ["SUVAT and free fall", "x-t and v-t graphs", "terminal velocity"]
+  },
+  {
+    "topic_id": "phy-04-projectile-motion",
+    "title": "Projectile and Circular Motion",
+    "file": "content/notes/physics/phy-04-projectile-motion.md",
+    "formulas": ["T=2usinθ/g", "H=u^2sin^2θ/2g", "R=u^2sin2θ/g", "F_c=mv^2/r"],
+    "objectives": ["projectile range/height", "45-degree max range", "centripetal force"]
+  },
+  {
+    "topic_id": "phy-05-newton-laws-friction",
+    "title": "Newton's Laws, Momentum and Friction",
+    "file": "content/notes/physics/phy-05-newton-laws-friction.md",
+    "formulas": ["F=ma", "p=mv, J=Ft=Δp", "F_f≤μN"],
+    "objectives": ["Newton laws and pulleys/lifts", "momentum conservation", "limiting friction"]
+  },
+  {
+    "topic_id": "phy-06-work-energy-power",
+    "title": "Work, Energy and Power",
+    "file": "content/notes/physics/phy-06-work-energy-power.md",
+    "formulas": ["W=Fdcosθ", "KE=1/2mv^2, PE=mgh", "P=W/t=Fv, efficiency=output/input×100%"],
+    "objectives": ["work and energy types", "conservation of mechanical energy", "power and efficiency"]
+  },
+  {
+    "topic_id": "phy-07-pressure-fluids",
+    "title": "Pressure, Fluids and Archimedes",
+    "file": "content/notes/physics/phy-07-pressure-fluids.md",
+    "formulas": ["P=F/A", "P=ρgh", "Upthrust=ρVg"],
+    "objectives": ["Pascal and hydraulic press", "barometer/manometer", "Archimedes and flotation"]
+  },
+  {
+    "topic_id": "phy-08-temperature-expansion",
+    "title": "Temperature, Heat and Thermal Expansion",
+    "file": "content/notes/physics/phy-08-temperature-expansion.md",
+    "formulas": ["T_K=T_C+273", "ΔL=αL0Δθ", "Q=mcΔθ, Q=mL"],
+    "objectives": ["scales and heat capacity", "calorimetry", "expansion and bimetal"]
+  },
+  {
+    "topic_id": "phy-09-gas-laws-vapours",
+    "title": "Gas Laws, Kinetic Theory and Vapours",
+    "file": "content/notes/physics/phy-09-gas-laws-vapours.md",
+    "formulas": ["P1V1=P2V2", "V1/T1=V2/T2", "PV/T=constant, PV=nRT"],
+    "objectives": ["Boyle/Charles/pressure laws", "kinetic theory", "saturated vapours and humidity"]
+  },
+  {
+    "topic_id": "phy-10-waves-sound",
+    "title": "Waves, Sound and Resonance",
+    "file": "content/notes/physics/phy-10-waves-sound.md",
+    "formulas": ["v=fλ", "2d=vt (echo)", "f_n=nv/2L open, (2n-1)v/4L closed"],
+    "objectives": ["wave classification", "echo and sound speed", "pipes, sonometer and resonance"]
+  },
+  {
+    "topic_id": "phy-11-reflection-refraction",
+    "title": "Reflection, Refraction and Dispersion",
+    "file": "content/notes/physics/phy-11-reflection-refraction.md",
+    "formulas": ["n=sini/sinr", "sinc=1/n", "apparent=real/n"],
+    "objectives": ["plane mirror images", "Snell and apparent depth", "TIR and dispersion"]
+  },
+  {
+    "topic_id": "phy-12-lenses-mirrors",
+    "title": "Mirrors, Lenses and Optical Instruments",
+    "file": "content/notes/physics/phy-12-lenses-mirrors.md",
+    "formulas": ["1/f=1/u+1/v", "m=v/u", "P=1/f (dioptre)"],
+    "objectives": ["mirror/lens images and ray diagrams", "power and combinations", "eye, microscope, telescope"]
+  },
+  {
+    "topic_id": "phy-13-electrostatics-fields",
+    "title": "Electrostatics, Fields and Capacitors",
+    "file": "content/notes/physics/phy-13-electrostatics-fields.md",
+    "formulas": ["F=kQ1Q2/r^2", "E=F/q, V=W/q, E=V/d", "C=Q/V, U=1/2QV"],
+    "objectives": ["Coulomb and field lines", "potential and uniform fields", "series/parallel capacitors"]
+  },
+  {
+    "topic_id": "phy-14-current-circuits",
+    "title": "Current, Resistance and Circuits",
+    "file": "content/notes/physics/phy-14-current-circuits.md",
+    "formulas": ["V=IR", "R=ρL/A", "P=IV=I^2R=V^2/R", "E=I(R+r)"],
+    "objectives": ["Ohm law and resistivity", "series/parallel and dividers", "EMF, power and billing"]
+  },
+  {
+    "topic_id": "phy-15-magnetism-induction",
+    "title": "Magnetism and Electromagnetic Induction",
+    "file": "content/notes/physics/phy-15-magnetism-induction.md",
+    "formulas": ["F=BILsinθ, F=Bqvsinθ", "ε=-NΔΦ/Δt", "Vp/Vs=Np/Ns=Is/Ip"],
+    "objectives": ["fields and Fleming rules", "Faraday/Lenz induction", "transformer and transmission"]
+  },
+  {
+    "topic_id": "phy-16-atomic-nuclear",
+    "title": "Atomic Structure and Nuclear Physics",
+    "file": "content/notes/physics/phy-16-atomic-nuclear.md",
+    "formulas": ["E=hf=hc/λ", "E=Δmc^2", "N=N0(1/2)^(t/T1/2)"],
+    "objectives": ["Bohr and photoelectric", "alpha/beta/gamma", "fission/fusion and half-life"]
+  },
+  {
+    "topic_id": "phy-17-practical-reasoning",
+    "title": "Practical Physics and Data Reasoning",
+    "file": "content/notes/physics/phy-17-practical-reasoning.md",
+    "formulas": ["slope=Δy/Δx", "T=2π√(l/g)", "mean=Σx/n"],
+    "objectives": ["experiment planning", "graphs and linearisation", "errors and WAEC Paper 3 technique"]
+  }
+]
