@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Cassava Farm at Noon:** Roots grip red soil, stem lifts branches,
 > broad leaves face the sun like solar panels, yellow flowers promise tubers.
 > By 2pm leaves droop slightly — losing water — yet sugar is being made inside.
-> Professor Whiskers says: *"Root drinks, stem lifts, leaf cooks, flower invites.*
+> Proffy says: *"Root drinks, stem lifts, leaf cooks, flower invites.*
 > *Learn the kitchen tests (starch, light, CO2) and no photosynthesis question can burn you."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Word equation + chemical + rate graph (rises then plateaus at limiting factor) a
 
 ## 2. Beginner — Root to Fruit Walk
 
-Professor Whiskers: *"Dig, lift, cook, invite, pack."*
+Proffy: *"Dig, lift, cook, invite, pack."*
 
 - Dig (roots): maize fibrous grips topsoil; mango tap anchors deep; cassava tuberous adventitious stores starch; root hairs (white fuzz behind tip) drink water + dissolved nitrates/phosphates. No cuticle, thin walls.
 - Lift (stem): young green photosynthesises; old woody supports (xylem vessels) + transports (xylem up water, phloem up/down food). Nodes sprout buds/cassava cuttings; thorns/climbing tendrils protect/climb.

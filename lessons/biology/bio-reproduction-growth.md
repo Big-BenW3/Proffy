@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Cassava Stems vs Maize Seeds:** Mama splits cassava stems (no seeds needed) — clones by cuttings.
 > Papa plants maize seeds (male + female needed) — new mixes each season.
 > Hydra buds in pond, Amoeba splits, toad lays jelly eggs, goat delivers kid via placenta.
-> Professor Whiskers holds onion root tip: *"Mitosis copies, meiosis halves, fertilisation restores.*
+> Proffy holds onion root tip: *"Mitosis copies, meiosis halves, fertilisation restores.*
 > *Pollination delivers, placenta feeds. Mix them and JAMB will mix you."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Pollination chant: **Pollination-Delivery, Fertilisation-Union, Fruit-Packaging.
 
 ## 2. Beginner — Babies in Compound
 
-Professor Whiskers: *"Count parents: one = copy, two = mix."*
+Proffy: *"Count parents: one = copy, two = mix."*
 
 - Cassava farm: stems cut into 25 cm cuttings planted slanted — sprout identical (vegetative, fast, no variation, disease spreads). Yam tubers, sweet potato vines, onion bulbs, ginger rhizomes similar.
 - Maize farm: tassels shed pollen to silks (wind cross-pollination) → grains varied (taller/shorter). Self (same plant) vs cross (different) — cross more vigorous (hybrid vigour).

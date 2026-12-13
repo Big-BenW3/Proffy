@@ -15,7 +15,7 @@ outcomes:
 > your aorta carries red blood cells full of oxygen.
 > Xylem is the borehole pipeline lifting water to the 10th floor (leaves);
 > phloem is the dispatch rider sharing cooked food to roots and fruits.
-> Professor Whiskers says: *"No transport, no trade. No circulation, no life.*
+> Proffy says: *"No transport, no trade. No circulation, no life.*
 > *Follow pressure — water, blood, food all move from high push to low pull."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -48,7 +48,7 @@ Artery = Away; Vein = Very near heart (valves); Capillary = Contact exchange.
 
 ## 2. Beginner — Pipes and Pumps
 
-Professor Whiskers: *"Plants have pipes without pumps; animals have pumps with pipes."*
+Proffy: *"Plants have pipes without pumps; animals have pumps with pipes."*
 
 - Suck zobo through straw: that's transpiration pull. Leaves evaporate → straw (xylem) pulls from cup (soil). No heart needed.
 - Cut cassava stem and taste milky latex/phloem: kitchen sharing food downward to tubers. Ring bark (remove phloem) → sugar piles above cut, roots starve — proves phloem carries food down.

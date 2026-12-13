@@ -15,7 +15,7 @@ outcomes:
 > onion, mushroom, pond water with Amoeba, sputum with bacteria, bread mould.
 > Without sorting, you cannot answer anything.
 > Taxonomy is the market master plan: which row, which stall, which trader.
-> Professor Whiskers says: *"Name it right, place it right, half the marks are yours."*
+> Proffy says: *"Name it right, place it right, half the marks are yours."*
 > Today we sort Monera (bacteria), Protista (Amoeba to Plasmodium) and Fungi (moulds to mushrooms)
 > the way WAEC specimens demand — with drawings, feeding modes and economic gossip.
 
@@ -50,7 +50,7 @@ Maize: Plantae-Angiospermae-Monocotyledonae-Poales-Poaceae-*Zea*-*mays*.
 
 ## 2. Beginner — Sorting Life (Body, Farm, Market)
 
-Professor Whiskers says: *"If it has no nucleus, send to Monera.*
+Proffy says: *"If it has no nucleus, send to Monera.*
 *If one cell with nucleus, Protista. If threads with chitin, Fungi."*
 
 ### 2.1 Farm walk

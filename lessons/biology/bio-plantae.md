@@ -15,7 +15,7 @@ outcomes:
 > On a Nsukka rock, moss cushions cling without true roots.
 > Behind the school, ferns unfurl near the tap.
 > In the farm, maize towers with flowers and grains.
-> Professor Whiskers says: *"Plants climbed from water to land by gaining pipes, roots and seeds.*
+> Proffy says: *"Plants climbed from water to land by gaining pipes, roots and seeds.*
 > *Trace that climb and WAEC specimens become family photos."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -45,7 +45,7 @@ outcomes:
 
 ## 2. Beginner — Climbing onto Land
 
-Professor Whiskers: *"Water is easy; land is hard — drying, gravity, distance.*
+Proffy: *"Water is easy; land is hard — drying, gravity, distance.*
 *Each plant group bought new equipment."*
 
 - Thallophytes (Spirogyra in pond, Fucus/seaweed at Lagos bar beach): no roots, no pipes, bathed in water — absorb all over, sperm swim freely.

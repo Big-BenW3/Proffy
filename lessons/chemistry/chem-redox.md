@@ -15,7 +15,7 @@ outcomes:
   - Dodge O.N. of H/O/peroxide traps
 ---
 
-# Redox: Oxidation Numbers and Half Equations â€” Professor Whiskers Chemistry (ULTRA-DETAILED)
+# Redox: Oxidation Numbers and Half Equations â€” Proffy Chemistry (ULTRA-DETAILED)
 
 > How to use: read Hook -> speak Terms aloud -> trace Deep Dive with pen -> cover and redo Worked Examples -> sketch Diagrams from memory -> attempt Solved Demo -> sit Practice timed -> heal in Clinic. Tick Checklist. WAEC rewards method marks (M1/A1); JAMB rewards speed + distractor kill.
 

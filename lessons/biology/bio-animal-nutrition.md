@@ -15,7 +15,7 @@ outcomes:
 > Your body must turn that party into blood, bone and energy by Sunday.
 > Teeth grind like grinding stones, stomach churns like a washing machine,
 > villi soak like sponges in palm oil.
-> Professor Whiskers says: *"Follow one grain of rice from lips to anus —*
+> Proffy says: *"Follow one grain of rice from lips to anus —*
 > *every enzyme, every pH, every absorption trick — and digestion can never fail you."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -45,7 +45,7 @@ outcomes:
 
 ## 2. Beginner — Tissues to Toilet Journey
 
-Professor Whiskers: *"Four tissues build you; six food classes fuel you;*
+Proffy: *"Four tissues build you; six food classes fuel you;*
 *nine metres of gut process you."*
 
 ### 2.1 Four tissues in your body

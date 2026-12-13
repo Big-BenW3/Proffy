@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Lagos at 6am:** Danfo smoke chokes Ojota, gutters clog with pure-water sachets,
 > Delta creek sheens with oil, Sokoto dust advances, cholera rumours follow floods.
 > Yet Gashaka forests shelter gorillas, Yankari elephants roam, markets recycle bottles.
-> Professor Whiskers wears a mask: *"You are the tenant destroying the house — and the only mason who can repair.*
+> Proffy wears a mask: *"You are the tenant destroying the house — and the only mason who can repair.*
 > *Trace germs, sort waste, plant trees. Examiners reward repair plans, not laments."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Pollution chant: **Air-Smoke, Water-Sewage/oil, Land-Refuse, Noise-Roar — Redu
 
 ## 2. Beginner — Germs, Smoke and Trees in Compound
 
-Professor Whiskers: *"Follow the germ's taxi, block the road."*
+Proffy: *"Follow the germ's taxi, block the road."*
 
 - Fever + chills after mosquito nights: female Anopheles (night, stagnant gutters/tins) → test (RDT) → full ACT (not half) + nets + drain + spray. Dirty surroundings breed.
 - Stooling after street food/rains: flies from latrine to exposed rice (cholera/typhoid oral-faecal) → ORS (salt-sugar-water) + boil/filter + cover food + latrines + handwash. Rice-water stools = cholera emergency.

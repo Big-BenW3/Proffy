@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Hot Pot vs Exam Fever:** Touch hot pot and hand jerks before you think — reflex.
 > Hear WAEC results and heart pounds, palms sweat — adrenaline.
 > Bean shoot bends to window light over days — auxin.
-> Professor Whiskers flashes torch: *"Pupil shrinks, knee kicks, plant bends.*
+> Proffy flashes torch: *"Pupil shrinks, knee kicks, plant bends.*
 > *Nerves are text messages; hormones are letters. Both deliver, speeds differ."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Nerves: fast/brief/electrical/wired; hormones: slow/lasting/chemical/blood.
 
 ## 2. Beginner — Messages in Compound
 
-Professor Whiskers: *"Pinch, shine, shout — watch bodies answer."*
+Proffy: *"Pinch, shine, shout — watch bodies answer."*
 
 - Touch hot kettle: hand withdraws before thought (spinal reflex protects). Knee tap with ruler: leg kicks (stretch receptors). Eye torch: pupil shrinks (protect retina).
 - Exam fear: mouth dry, heart thumps, breath fast — adrenal medulla adrenaline prepares fight/flight (more glucose from liver, blood to muscles, pupils wide to see).

@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Market Porters vs Mango Trees:** A porter balances 50 kg garri on her head — spine, muscles, joints cooperating.
 > A mango stands 10 m without muscles — turgor + wood doing the work.
 > An earthworm crawls without legs; a cockroach scuttles with six; Tilapia swims without limbs like ours.
-> Professor Whiskers lifts a bone: *"Plants brace with water and wood; animals brace with pressure, armour or bones.*
+> Proffy lifts a bone: *"Plants brace with water and wood; animals brace with pressure, armour or bones.*
 > *Muscles only pull — never push — so they work in opposite pairs."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Muscle chant: **Flex-Bend, Extend-Straighten — pairs oppose.**
 
 ## 2. Beginner — Bracing in Compound
 
-Professor Whiskers: *"Poke, bend, carry — feel supports."*
+Proffy: *"Poke, bend, carry — feel supports."*
 
 - Bite garden egg: crisp = turgid cells; leave sliced in sun: limp = wilted (water lost, vacuole shrinks). Soak salted leaves: plasmolysed (water leaves to salty outside).
 - Earthworm in palm: soft, squeezes via fluid pressure; bristles (setae) scratch (anchor). No bones/armour.

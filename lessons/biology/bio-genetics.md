@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Family Resemblance in Ibadan:** Papa tall, Mama short, children tall but one short.
 > Red hibiscus × white gives pink children. Papa A blood + Mama B gives AB baby.
 > Two healthy AS carriers marry and birth an SS child with crises — love meets Punnett.
-> Professor Whiskers rolls dice: *"Each child is a fresh toss. Genes shout (dominant) or whisper (recessive).*
+> Proffy rolls dice: *"Each child is a fresh toss. Genes shout (dominant) or whisper (recessive).*
 > *Learn the 3:1 drumbeat and the 1:2:1 twin, and JAMB ratios become music."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -46,7 +46,7 @@ Blood groups: A (IAIA/IAi), B (IBIB/IBi), AB (IAIB codominant, universal recipie
 
 ## 2. Beginner — Remixes and Shouts
 
-Professor Whiskers: *"Papa gives one copy, Mama gives one. Loud shouts, quiet hides."*
+Proffy: *"Papa gives one copy, Mama gives one. Loud shouts, quiet hides."*
 
 ### 2.1 Pea to people
 

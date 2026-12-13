@@ -15,7 +15,7 @@ outcomes:
 > By 6:05 the tomatoes are still there, silent and still.
 > Her three-year-old tugs her wrapper, shouting for akara — moving, breathing, eating, growing.
 > The goat tied to the stall bleats, drops dung, swishes flies away when touched.
-> Professor Whiskers whispers: *"Life announces itself. Non-life just sits there."*
+> Proffy whispers: *"Life announces itself. Non-life just sits there."*
 > This lesson gives you the 8-point test (MR NIGER D) to tell them apart,
 > the market-stall map of the cell, and the ladder from cell to whole organism
 > that WAEC practical and JAMB theory both love to examine.
@@ -50,7 +50,7 @@ Say it as "Mister Niger-D" — the Niger River man who is alive in all 8 ways.
 
 ## 2. Beginner — Life Around You (Body, Farm, Market)
 
-Professor Whiskers says: *"A market woman knows life when she sees it.*
+Proffy says: *"A market woman knows life when she sees it.*
 *Goat bleats, moves, eats, grows, drops waste, gives kids. Stone does none of that."*
 
 ### 2.1 The compound test

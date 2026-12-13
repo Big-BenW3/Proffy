@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Mosquitoes Beat Our Drugs:** 1970s chloroquine cleared malaria; 2000s mosquitoes ignored pyrethroids.
 > Cassava bred for mosaic resistance outyields old varieties.
 > Peppered moths darkened over Manchester soot, then lightened after clean air.
-> Professor Whiskers holds a fossil ammonite: *"Life changes. Survivors leave more copies.*
+> Proffy holds a fossil ammonite: *"Life changes. Survivors leave more copies.*
 > *Resistance is evolution happening in your ward — learn its steps and WAEC cannot trap you."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -46,7 +46,7 @@ Selection chant: **Variation → Overproduce → Struggle → Survivors → Inhe
 
 ## 2. Beginner — Why Things Change
 
-Professor Whiskers: *"Nature is a strict principal: many apply, few pass, passers repeat."*
+Proffy: *"Nature is a strict principal: many apply, few pass, passers repeat."*
 
 - Mosquito nets 2010 killed most; few with detox genes survived → bred → now nets less effective (directional selection for resistance). Same with antibiotics (MRSA) and herbicides (Striga).
 - Giraffe story: Lamarck said stretching in one life lengthened necks and passed on (like stretched earlobes inherited — false). Darwin said tall-neck variants among calves reached acacia leaves in drought, survived, passed tall genes (population shifts, not individual stretches).

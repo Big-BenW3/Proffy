@@ -15,7 +15,7 @@ outcomes:
 > Cockroaches scatter when Mama lifts the crate.
 > Tilapia gasps in a basin, toad croaks by the gutter, wall gecko clicks on the wall.
 > Fowl flaps, goat bleats, baby cries — all animals, yet built differently.
-> Professor Whiskers says: *"Count germ layers, body cavity, segments and skeletons —*
+> Proffy says: *"Count germ layers, body cavity, segments and skeletons —*
 > *then every specimen falls into its row."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -48,7 +48,7 @@ Porifera (no symmetry) → Cnidaria (radial, diploblastic) → Platyhelminthes �
 
 ## 2. Beginner — Meeting the Animals
 
-Professor Whiskers: *"Ask four questions: layers? cavity? segments? skeleton?"*
+Proffy: *"Ask four questions: layers? cavity? segments? skeleton?"*
 
 - Damp soil after rain: earthworm (annelid) — long segments, setae bristles, clitellum band, moist cuticle for breathing. Good soil aerator; fish bait.
 - Kitchen at night: cockroach (arthropod insect) — 3 body parts (head/thorax/abdomen), 6 legs, 2 pairs wings, antennae, chitin that is shed. Spreads germs; moves fast.

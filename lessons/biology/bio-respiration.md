@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Morning Run in Surulere:** You sprint for the bus, chest heaves, sweat pours.
 > Inside, mitochondria burn glucose like generators; lungs bellow like blacksmith bellows;
 > limewater in the lab turns milky when you blow — your waste CO2 betraying you.
-> Professor Whiskers pants: *"Breathing is doors opening; respiration is fire inside.*
+> Proffy pants: *"Breathing is doors opening; respiration is fire inside.*
 > *Mix them and JAMB will catch you."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -49,7 +49,7 @@ Yeast: C6H12O6 → 2C2H5OH + 2CO2 + energy (2 ATP).
 
 ## 2. Beginner — Fire and Bellows
 
-Professor Whiskers: *"Generator (mitochondrion) burns fuel (glucose).*
+Proffy: *"Generator (mitochondrion) burns fuel (glucose).*
 *Bellows (lungs) bring air. Windows (surfaces) swap gases."*
 
 - Blow into limewater with straw: turns milky in seconds — your cells made CO2. Inhaled air through same straw milks slowly — less CO2. Classic WAEC: exhaled has ~4% CO2 vs 0.03% inhaled, 16% O2 vs 21%.

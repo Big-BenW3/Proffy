@@ -15,7 +15,7 @@ outcomes:
   - Dodge filtrate/residue and mp-range traps
 ---
 
-# Separation Techniques and Purity â€” Professor Whiskers Chemistry (ULTRA-DETAILED)
+# Separation Techniques and Purity â€” Proffy Chemistry (ULTRA-DETAILED)
 
 > How to use: read Hook -> speak Terms aloud -> trace Deep Dive with pen -> cover and redo Worked Examples -> sketch Diagrams from memory -> attempt Solved Demo -> sit Practice timed -> heal in Clinic. Tick Checklist. WAEC rewards method marks (M1/A1); JAMB rewards speed + distractor kill.
 

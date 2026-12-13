@@ -15,7 +15,7 @@ outcomes:
   - Convert C/K, cm3/dm3, mmHg/kPa
 ---
 
-# Gas Laws and Kinetic Theory â€” Professor Whiskers Chemistry (ULTRA-DETAILED)
+# Gas Laws and Kinetic Theory â€” Proffy Chemistry (ULTRA-DETAILED)
 
 > How to use: read Hook -> speak Terms aloud -> trace Deep Dive with pen -> cover and redo Worked Examples -> sketch Diagrams from memory -> attempt Solved Demo -> sit Practice timed -> heal in Clinic. Tick Checklist. WAEC rewards method marks (M1/A1); JAMB rewards speed + distractor kill.
 

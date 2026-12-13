@@ -277,7 +277,7 @@ Anchor/UBE/PHC/CNG tags (2).
 
 **Next:** Full revision: redo all 17 checklists, timed PPC/MRP/PED/CPI/BOT calcs, WAEC
 diagram drills (PPC, D/S+controls, elasticity, TU/MU+budget, TP/MP, AC/MC+MR, monopoly,
-labour floor, circular flow, AD/AS, fiscal, FX, pyramid, PPC-growth). Professor Whiskers
+labour floor, circular flow, AD/AS, fiscal, FX, pyramid, PPC-growth). Proffy
 says: scarcity → systems → tools → D/S → elasticity → consumer → production → costs →
 structures → labour → GDP → money/CBN → fiscal → trade → pop → development. Good luck JAMB/WAEC!
 

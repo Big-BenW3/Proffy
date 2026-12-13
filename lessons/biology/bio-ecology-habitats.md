@@ -14,7 +14,7 @@ outcomes:
 > **Hook — From Bar Beach to Sahel:** Bar Beach waves crash salty; Lekki lagoon mixes fresh-salt;
 > Niger pools fresh; rainforest Ijebu dark and damp; Jos plateau grassy; Sokoto dusty and thorny.
 > Each place houses tenants fitted to it — mangrove breathing roots, cactus storing, Tilapia gills.
-> Professor Whiskers dips a thermometer: *"Measure the house, meet the tenants, trace who eats whom.*
+> Proffy dips a thermometer: *"Measure the house, meet the tenants, trace who eats whom.*
 > *Remove one eater and the web shakes — that shake is WAEC's favourite question."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -46,7 +46,7 @@ Instruments chant: **Thermometer-Temp, Rain gauge-Rain, Hygrometer-Humidity, Ane
 
 ## 2. Beginner — Houses and Tenants
 
-Professor Whiskers: *"No fish climbs iroko; no monkey lives in sea. House decides tenants."*
+Proffy: *"No fish climbs iroko; no monkey lives in sea. House decides tenants."*
 
 - Bar Beach marine: salty (35‰), waves, tides; tenants: seaweeds (holdfasts), crabs (burrow), mullets (drink sea, secrete salts), plankton drift. No freshwater Tilapia (would dehydrate).
 - Lagos lagoon estuarine: mixed, tides, muddy; mullets/tarpon euryhaline (tolerate swing), oysters filter, mangrove stilts + breathing roots + seeds germinating on mother (vivipary) + salt glands.

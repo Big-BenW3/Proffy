@@ -15,7 +15,7 @@ outcomes:
 > Mark 20 Tilapia, release, recatch 30 with 6 marked — estimate pond stock for feeding.
 > Dig a pit: dark topsoil, red subsoil, cracked parent rock — each layer feeds differently.
 > Burn bush and nitrogen flies as smoke; plant beans and Rhizobium restores.
-> Professor Whiskers holds a quadrat frame: *"Sample small, scale honestly.*
+> Proffy holds a quadrat frame: *"Sample small, scale honestly.*
 > *Soil is a bank — deposits (litter/fertiliser) vs withdrawals (harvest/leaching)."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Formula chant: **P = M×C/R; Density = Count/Area; %Frequency = Hits/Throws×100
 
 ## 2. Beginner — Crowds, Ground and Cycles
 
-Professor Whiskers: *"You cannot count every ant; you sample. You cannot see nitrogen; you trace."*
+Proffy: *"You cannot count every ant; you sample. You cannot see nitrogen; you trace."*
 
 - Grasshoppers: throw 1 m² quadrat 10 times randomly, average 4 → 40,000 per hectare (10,000 m²). Mark 10 lizards paint, recatch 20 with 5 marked → ~40 total. Mobile needs recapture, sessile quadrats.
 - Human compound: births + arrivals (students) − deaths − departures = growth; J-curve church camp (unlimited food) vs S-curve hostel (beds limited, K).

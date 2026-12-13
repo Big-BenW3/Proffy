@@ -14,7 +14,7 @@ outcomes:
 > **Hook — Lagos Sewage vs Body Sewage:** LAWMA trucks carry market waste daily;
 > your kidneys filter 180 litres of blood fluid daily, returning 179.
 > If trucks strike, refuse piles and stinks; if kidneys fail, urea poisons and kills.
-> Professor Whiskers holds a dialysis bag: *"This machine is an artificial kidney —*
+> Proffy holds a dialysis bag: *"This machine is an artificial kidney —*
 > *salt, water and urea must balance, or cells shrivel or burst."*
 
 ## 1. Terminology Encyclopaedia — 3 Ways Each
@@ -47,7 +47,7 @@ Nitrogen ladder: Ammonia (fish, toxic, much water) → Urea (mammals, medium) �
 
 ## 2. Beginner — Who Throws What
 
-Professor Whiskers: *"Every waste has its truck."*
+Proffy: *"Every waste has its truck."*
 
 - Lungs breathe out CO2 + water vapour (aerobic waste) — blow limewater milky.
 - Skin sweats water + salts + trace urea (cooling + excretion) — salty taste on harmattan lips.

@@ -15,7 +15,7 @@ outcomes:
   - Handle ethanol fuel, acid strength, sweet esters
 ---
 
-# Reactions of Organic Compounds â€” Professor Whiskers Chemistry (ULTRA-DETAILED)
+# Reactions of Organic Compounds â€” Proffy Chemistry (ULTRA-DETAILED)
 
 > How to use: read Hook -> speak Terms aloud -> trace Deep Dive with pen -> cover and redo Worked Examples -> sketch Diagrams from memory -> attempt Solved Demo -> sit Practice timed -> heal in Clinic. Tick Checklist. WAEC rewards method marks (M1/A1); JAMB rewards speed + distractor kill.
 
