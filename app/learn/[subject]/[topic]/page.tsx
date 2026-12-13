@@ -36,6 +36,7 @@ const API_MOOD: Record<string, MascotMood> = {
 
 function formatLite(md: string): string {
   return md
+    .replace(/^---[\s\S]*?---\s*/, "")
     .replace(/&/g, "&amp;").replace(/</g, "&lt;")
     .replace(/^### (.*)$/gm, "<h4>$1</h4>")
     .replace(/^## (.*)$/gm, "<h3>$1</h3>")
