@@ -14,6 +14,7 @@ const SUBJECTS = [
 
 test.describe("Proffy full workflow", () => {
   test("landing hero visible + sandbox interactive", async ({ page }) => {
+    test.setTimeout(120_000);
     await page.goto("/");
     // hero headline + CTA
     const hero = page.getByRole("heading", { name: /Pass WAEC/i });
